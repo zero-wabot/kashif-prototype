@@ -17,7 +17,8 @@ const LABELS = {
 
 let model = null;
 
-function renderMetrics(m) {
+function renderMetrics(model) {
+  const m = model.metrics;
   const cv = m.cv;
   const box = $('#metrics');
   box.innerHTML = '';
@@ -25,8 +26,8 @@ function renderMetrics(m) {
     ['دقة النصب/عادي', (cv['binary_scam_at_0.35'].accuracy * 100).toFixed(0) + '%'],
     ['استرجاع (recall)', (cv['binary_scam_at_0.35'].recall * 100).toFixed(0) + '%'],
     ['دقة التنبؤ (precision)', (cv['binary_scam_at_0.35'].precision * 100).toFixed(0) + '%'],
-    ['أنواع النصب المتعرّفة', String(m.classes.length - 1)],
-    ['رسايل موسومة', String(m.corpus_size || cv.per_class ? (m.corpus_size || 169) : '—')]
+    ['أنواع النصب المتعرّفة', String(model.classes.length - 1)],
+    ['رسايل موسومة', String(m.corpus_size || '—')]
   ];
   for (const [k, v] of items) {
     const d = el('div', 'metric');
@@ -132,11 +133,11 @@ async function init() {
     const res = await fetch('model/model.json');
     model = await res.json();
     $('#ver').textContent = 'v' + model.version;
-    renderMetrics(model.metrics);
+    renderMetrics(model);
     const params = new URLSearchParams(location.search);
     if (params.get('t')) { $('#msg').value = params.get('t'); run(); }
   } catch (err) {
-    $('#ver').textContent = 'الموديل مش اتحمّل';
+    $('#ver').textContent = 'حصلت مشكلة في تحميل الموديل';
     console.error(err);
   }
 }
