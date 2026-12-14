@@ -22,9 +22,9 @@ function renderMetrics(m) {
   const box = $('#metrics');
   box.innerHTML = '';
   const items = [
-    ['دقة النصب/عادي', (cv.binary_scam_at_0.35.accuracy * 100).toFixed(0) + '%'],
-    ['استرجاع (recall)', (cv.binary_scam_at_0.35.recall * 100).toFixed(0) + '%'],
-    ['دقة التنبؤ (precision)', (cv.binary_scam_at_0.35.precision * 100).toFixed(0) + '%'],
+    ['دقة النصب/عادي', (cv['binary_scam_at_0.35'].accuracy * 100).toFixed(0) + '%'],
+    ['استرجاع (recall)', (cv['binary_scam_at_0.35'].recall * 100).toFixed(0) + '%'],
+    ['دقة التنبؤ (precision)', (cv['binary_scam_at_0.35'].precision * 100).toFixed(0) + '%'],
     ['أنواع النصب المتعرّفة', String(m.classes.length - 1)],
     ['رسايل موسومة', String(m.corpus_size || cv.per_class ? (m.corpus_size || 169) : '—')]
   ];
