@@ -1,0 +1,111 @@
+{
+  "n": 14,
+  "tp": 8,
+  "fp": 0,
+  "fn": 0,
+  "tn": 6,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "accuracy": 1,
+  "items": [
+    {
+      "text": "مساء الخير، انا موظف في البنك وبنراجع عمليات اليوم. محتاج من حضرتك الرقم اللي جالك في الرساله دلوقتي عشان نوقف العمليه",
+      "truth": "otp_phishing",
+      "label": "scam",
+      "score": 0.701,
+      "family": "bank_impersonation"
+    },
+    {
+      "text": "حضرتك فيه مشكله في بياناتك المسجله عندنا، لازم تدخل تحدثها من اللينك ده قبل ما الحساب يتوقف",
+      "truth": "bank_impersonation",
+      "label": "scam",
+      "score": 0.677,
+      "family": "bank_impersonation"
+    },
+    {
+      "text": "اسم حضرتك طلع في سحب العيد، عايزين نعرف توصلنا ليك ازاي عشان نبعت الهديه",
+      "truth": "fake_prize",
+      "label": "scam",
+      "score": 0.8,
+      "family": "fake_prize"
+    },
+    {
+      "text": "في فرصه شغل مرنه من البيت، شغلك على تليفونك بس، والدخل بيتحسب كل اسبوع",
+      "truth": "job_scam",
+      "label": "scam",
+      "score": 0.677,
+      "family": "job_scam"
+    },
+    {
+      "text": "عندنا طرد ليك واقف في مخزن الشحن، محتاج دفعه صغيره عشان يتحرك ناحية عنوانك",
+      "truth": "delivery_scam",
+      "label": "suspicious",
+      "score": 0.545,
+      "family": "delivery_scam"
+    },
+    {
+      "text": "حابب تحول مبلغ صغير لمبلغ اكبر؟ ابعتلي وانا اردلك الضعف اول الشهر",
+      "truth": "loan_investment",
+      "label": "suspicious",
+      "score": 0.387,
+      "family": "ham"
+    },
+    {
+      "text": "فيه محادثات وصور بينا، لو مش عايز حد يشوفها يبقى تحول المبلغ النهارده",
+      "truth": "romance_sextortion",
+      "label": "suspicious",
+      "score": 0.48,
+      "family": "romance_sextortion"
+    },
+    {
+      "text": "الاداره العامه للمرور: عليك مخالفه، سددها من اللينك قبل نهايه الشهر عشان مايتحولش للنيابه",
+      "truth": "gov_fine",
+      "label": "scam",
+      "score": 0.776,
+      "family": "gov_fine"
+    },
+    {
+      "text": "انا تحت العماره، نازل ولا استنى؟",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.22,
+      "family": "ham"
+    },
+    {
+      "text": "الكورس هيبدأ الاسبوع الجاي، هبعتلك الجدول على الميل",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.084,
+      "family": "ham"
+    },
+    {
+      "text": "فاتوره المياه ٨٥ جنيه، اخر ميعاد ٢٥",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.079,
+      "family": "ham"
+    },
+    {
+      "text": "العميل وافق، نبدأ التنفيذ يوم السبت ان شاء الله",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.108,
+      "family": "ham"
+    },
+    {
+      "text": "محتاج اشوف الكود بتاع الصفحه الاخيره، ابعتهولي على الميل",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.107,
+      "family": "ham"
+    },
+    {
+      "text": "الاجتماع اتنقل للساعه ١٢، الميعاد القديم كان ١٠",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.074,
+      "family": "ham"
+    }
+  ]
+}

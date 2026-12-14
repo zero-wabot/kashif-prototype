@@ -1,0 +1,13 @@
+{
+  "name": "kashif",
+  "version": "1.0.0",
+  "description": "Kashif — Egyptian Arabic scam-message detector (rules + trained classifier), runs fully in the browser and in a tiny Node service.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "train": "python3 model/train.py",
+    "eval:holdout": "node eval/holdout_eval.mjs",
+    "serve": "node server/server.js",
+    "test": "node tests/engine.test.mjs"
+  }
+}

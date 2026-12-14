@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كاشف — اكشف رسايل النصب في ثانية</title>
+<meta name="description" content="كاشف بيقرا رسالة الواتساب اللي شاكك فيها وبيقولك في ثانية: نصب، مشبوهة، ولا عادية — مع الأسباب واللي تعمله. التحليل بيحصل على جهازك.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕵️</text></svg>">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark">كاشف</span>
+    <span class="sub">اكشف النصب قبل ما تدفع</span>
+  </div>
+  <a class="ghost" href="#how">إزاي بيشتغل؟</a>
+</header>
+
+<main>
+  <section class="card">
+    <label class="lbl" for="msg">الصق الرسالة اللي شاكك فيها</label>
+    <textarea id="msg" rows="5" placeholder="مثال: مبروك، انت الفائز بجايزة ٥٠ الف جنيه. للاستلام ابعت بياناتك على الرابط..."></textarea>
+    <div class="samples" id="samples"></div>
+    <div class="row">
+      <button id="go" class="primary">حلّل الرسالة</button>
+      <button id="clear" class="plain">مسح</button>
+    </div>
+    <p class="privacy">كل التحليل بيحصل جوه المتصفح على جهازك. الرسالة مش بتتبعت لأي سيرفر ومش بتتسجل عندنا.</p>
+  </section>
+
+  <section id="result" class="hidden" aria-live="polite"></section>
+
+  <section id="how" class="card how">
+    <h2>إزاي كاشف بيشتغل؟</h2>
+    <ol>
+      <li><b>تنضيف النص:</b> بيوحّد الحروف العربية (أ إ آ → ا، ى → ي، ة → ه)، بيحوّل الأرقام العربي لاتيني، وبيفهم العربي الفرانكو (Arabizi) زي «el shoghl» و «3ayez».</li>
+      <li><b>قواعد صريحة:</b> بيلمّ علامات معروفة زي طلب كود تحقق، طلب بيانات كارت، رسوم مقدّم، جايزة، ضغط بالوقت، ودومينات مشبوهة (امتداد غريب، شرطة في اسم الدومين، لينك مختصر).</li>
+      <li><b>موديل تعلّم آلي:</b> مصنّف انحدار لوجستي متعدد الفئات اتدرب على رسايل عربي مصري موسومة بإيدنا، بيدّي احتمالية النصب ونوعه (٩ أنواع).</li>
+      <li><b>القرار النهائي:</b> بنجمع القواعد مع الموديل، وأي إشارة خطيرة (كود تحقق، بيانات كارت، ابتزاز) بترفع الحكم فورًا.</li>
+    </ol>
+    <div id="metrics" class="metrics"></div>
+    <p class="fine">الأرقام دي من اختبار ٥ أضعاف على الكوربس (cross-validation). الكوربس صغير ومكتوب بإيد واحدة، فالأرقام دي مؤشر مش ضمان. الموديل والقواعد كلهم مفتوحين في الريبو.</p>
+  </section>
+</main>
+
+<footer>
+  <span>كاشف — مشروع لـ ForgeHacks December 2026 (تراك AI + Cybersecurity)</span>
+  <span id="ver"></span>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

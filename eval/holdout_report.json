@@ -1,0 +1,125 @@
+{
+  "n": 16,
+  "tp": 9,
+  "fp": 0,
+  "fn": 0,
+  "tn": 7,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "accuracy": 1,
+  "items": [
+    {
+      "text": "لو سمحت محتاج مساعده سريعه، في رساله جاتلي فيها رقم وانت اكدلي الرقم اللي وصلك عشان العمليه تعدي",
+      "truth": "otp_phishing",
+      "label": "suspicious",
+      "score": 0.598,
+      "family": "otp_phishing"
+    },
+    {
+      "text": "حضرتك حسابك فيه مشكله امنيه بسيطه، ابعتلي صوره الكارت وشكرا",
+      "truth": "bank_impersonation",
+      "label": "suspicious",
+      "score": 0.648,
+      "family": "bank_impersonation"
+    },
+    {
+      "text": "اخي العزيز انت من ضمن ١٠ اسماء اتحطوا في السحب الكبير، كلمنا عشان نرتب التسليم",
+      "truth": "fake_prize",
+      "label": "suspicious",
+      "score": 0.531,
+      "family": "fake_prize"
+    },
+    {
+      "text": "في شغلانه حلوه قدامك، تقييم مطاعم من الموبايل، الدفع كل اسبوع على فودافون كاش",
+      "truth": "job_scam",
+      "label": "scam",
+      "score": 0.904,
+      "family": "job_scam"
+    },
+    {
+      "text": "فيه طرد باسمك واقف في المخزن ومحتاج ٦٠ جنيه مصاريف نقل عشان يتحرك",
+      "truth": "delivery_scam",
+      "label": "scam",
+      "score": 0.677,
+      "family": "delivery_scam"
+    },
+    {
+      "text": "ابعتلنا مبلغ صغير النهارده وارجعلك ضعفه اول الشهر، من غير اي مخاطره عليك",
+      "truth": "loan_investment",
+      "label": "scam",
+      "score": 0.657,
+      "family": "loan_investment"
+    },
+    {
+      "text": "معايا مقاطع تخصك، تحب تدفع ولا اشوفلها حل تاني مع الناس اللي تعرفهم",
+      "truth": "romance_sextortion",
+      "label": "scam",
+      "score": 0.671,
+      "family": "romance_sextortion"
+    },
+    {
+      "text": "تنبيه من الاداره العامه: عليك مبلغ متأخر، سدده من اللينك قبل يوم ٢٠ عشان مايترفعش عليك اجراء",
+      "truth": "gov_fine",
+      "label": "scam",
+      "score": 0.676,
+      "family": "gov_fine"
+    },
+    {
+      "text": "كل مستخدمي المحفظه هيكسبوا ضعف المبلغ اللي هيبعتوه خلال ٢٤ ساعه",
+      "truth": "crypto_giveaway",
+      "label": "scam",
+      "score": 0.754,
+      "family": "crypto_giveaway"
+    },
+    {
+      "text": "انت فين؟ انا مستنيك تحت البيت من نص ساعه",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.299,
+      "family": "ham"
+    },
+    {
+      "text": "الاجتماع اتأجل للساعه ١١، هبعتلك اللينك على الميل",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.082,
+      "family": "ham"
+    },
+    {
+      "text": "الفريق خلص التاسك بتاع الشهر ده، التقرير في الدرايف",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.115,
+      "family": "ham"
+    },
+    {
+      "text": "معلش على التأخير، كنت في مشوار. هبعتلك الملف دلوقتي",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.112,
+      "family": "ham"
+    },
+    {
+      "text": "سعر المتر في المنطقه دي بقى ١٢ الف جنيه، غالي عن السنه اللي فاتت",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.148,
+      "family": "ham"
+    },
+    {
+      "text": "الطفل جاب نتيجة كويسه في الامتحان، هنخرجه نتعشى النهارده",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.104,
+      "family": "ham"
+    },
+    {
+      "text": "لو محتاج مساعده في الكود قولي وانا اشوفه معاك بكره الصبح",
+      "truth": "ham",
+      "label": "safe",
+      "score": 0.088,
+      "family": "ham"
+    }
+  ]
+}
